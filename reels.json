@@ -1,0 +1,24 @@
+{
+  "reels": [
+    {
+      "id": "1abfdc89a9",
+      "date": "2026-12-03T20:01:45.000Z",
+      "title": "Nobody remembers slide 14.",
+      "caption": "Nobody remembers slide 14. They remember the dodgy kebab. Your brain's wired for stories, not detail, so next time you present, tell one. Set the scene, say what happened and how it felt, then what changed. Send this to whoever's doing the best man's speech next.",
+      "video": "reels/1abfdc89a9.mp4",
+      "poster": "reels/1abfdc89a9.jpg",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/fmEijLlvACk"
+      }
+    },
+    {
+      "id": "7e1ee33cd3",
+      "date": "2026-12-02T12:32:42.495Z",
+      "title": "I'm Adam. I've spent over a decade coaching people through high-stakes presentations, and I still get nervous.",
+      "caption": "I'm Adam. I've spent over a decade coaching people through high-stakes presentations, and I still get nervous. Nobody remembers perfect. Follow for easy ways to be memorable just by being you, with a bit of neuroscience, because I'm a geek. Send this to someone else who feels like we do.",
+      "video": "reels/7e1ee33cd3.mp4",
+      "poster": "reels/7e1ee33cd3.jpg",
+      "links": {}
+    }
+  ]
+}

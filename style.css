@@ -21,7 +21,7 @@ footer a { color: var(--grey); margin-right: 16px; }
 body.home main { display: none; }
 .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px 24px 4px; gap: 12px; }
 .hero-logo { width: min(420px, 80vw); mix-blend-mode: lighten; margin-top: 6px; }
-.tagline { font-size: clamp(20px, 2.4vw, 26px); color: var(--grey); }
+.tagline { font-size: clamp(20px, 2.4vw, 26px); color: var(--grey); margin: 0; }
 .socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .socials a { font-size: 16px; padding: 9px 20px; }
 .socials a, .watch a {
@@ -31,10 +31,11 @@ body.home main { display: none; }
 .socials a:hover, .watch a:hover { transform: translateY(-2px); }
 .section-head { font-family: "Anton", Impact, sans-serif; font-weight: 400; color: var(--orange); font-size: clamp(38px, 5vw, 56px); text-align: center; margin: 0 0 28px; }
 
-.reels { padding: 18px 0 20px; }
+.reels { padding: 10px 0 20px; }
 .kicker { font-family: "Anton", Impact, sans-serif; color: var(--orange); font-size: 22px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 4px; }
-.feature { max-width: 1000px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: auto 1fr; gap: 44px; align-items: center; }
-.player { position: relative; aspect-ratio: 9 / 16; width: clamp(240px, calc((100vh - 290px) * 9 / 16), 380px); border-radius: 26px; overflow: hidden; background: #0f1116; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.feature { max-width: 1000px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: auto 1fr; gap: 44px; align-items: start; }
+.feature-info { align-self: center; }
+.player { position: relative; aspect-ratio: 9 / 16; width: clamp(240px, calc((100vh - 270px) * 9 / 16), 380px); border-radius: 26px; overflow: hidden; background: #0f1116; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
 .player video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .sound { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); border: none; cursor: pointer;
   background: rgba(31,34,43,.85); color: var(--white); font: 600 15px "Fraunces", serif; padding: 9px 16px; border-radius: 999px; }

@@ -1,0 +1,18 @@
+@font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+:root { --orange: #E8552D; --navy: #1F222B; --grey: #B8C1D0; --white: #FFFFFF; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--navy); color: var(--white); font-family: "Fraunces", Georgia, serif; font-size: 19px; line-height: 1.6; }
+main { max-width: 720px; margin: 0 auto; padding: 56px 24px 40px; }
+.logo { width: min(340px, 80vw); display: block; mix-blend-mode: lighten; }
+h1 { font-family: "Anton", Impact, sans-serif; font-weight: 400; color: var(--orange); font-size: clamp(40px, 7vw, 60px); line-height: 1.05; margin: 40px 0 16px; }
+h2 { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 26px; margin: 32px 0 8px; }
+p, li { margin-bottom: 12px; }
+ul { margin-left: 22px; }
+a { color: var(--orange); }
+.lede { font-size: 23px; color: var(--grey); }
+.links { list-style: none; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.links a { display: inline-block; text-decoration: none; color: var(--white); background: var(--orange); font-family: "Anton", Impact, sans-serif; letter-spacing: .03em; padding: 12px 22px; border-radius: 999px; }
+footer { max-width: 720px; margin: 0 auto; padding: 24px; color: var(--grey); font-size: 15px; border-top: 1px solid rgba(184,193,208,.15); }
+footer a { color: var(--grey); margin-right: 16px; }
+.small { color: var(--grey); font-size: 16px; }

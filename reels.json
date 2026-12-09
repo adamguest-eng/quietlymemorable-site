@@ -1,6 +1,26 @@
 {
   "reels": [
     {
+      "id": "e48558d8d2",
+      "date": "2026-12-08T18:30:28.000Z",
+      "title": "That voice in your head telling you you're rubbish?",
+      "caption": "That voice in your head telling you you're rubbish? It's not out to get you. It's been keeping humans safe for thousands of years.\nSo give it a face. Someone you love, looking out for you.\nThanks to @melodywilding for this one.\nSave it for your next big presentation.",
+      "video": "reels/e48558d8d2.mp4",
+      "poster": "reels/e48558d8d2.jpg",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/q3RIRwpsdJE"
+      }
+    },
+    {
+      "id": "fe810b62fc",
+      "date": "2026-12-08T11:39:52.000Z",
+      "title": "Your brain lies to you before you present.",
+      "caption": "Your brain lies to you before you present. Not to be cruel. It's just trying to protect you, and it's rubbish at facts.\nWhich one does your brain say loudest?",
+      "video": null,
+      "poster": "reels/fe810b62fc.jpg",
+      "links": {}
+    },
+    {
       "id": "93066fb379",
       "date": "2026-12-06T18:30:00.000Z",
       "title": "Ever felt like one presentation decides everything?",
